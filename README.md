@@ -1,10 +1,10 @@
-# 🛠️ FreeToolWise — 264+ Free Online Web Tools, Topic Hubs & Guides
+# 🛠️ FreeToolWise — 274+ Free Online Web Tools, Topic Hubs & Guides
 
-> **FreeToolWise** is an open, lightning-fast, and privacy-first suite of **264+ client-side web utilities**, **16 topic hubs**, and **25 in-depth technical guides**. Designed for developers, writers, designers, students, and digital creators. **No sign-up. No subscriptions. 100% browser-based & privacy-safe.**
+> **FreeToolWise** is an open, lightning-fast, and privacy-first suite of **274+ client-side web utilities**, **16 topic hubs**, **Discover engineering research**, and **in-depth technical guides**. Designed for developers, writers, designers, students, and digital creators. **No sign-up. No subscriptions. 100% browser-based & privacy-safe.**
 
 👉 **Launch FreeToolWise Now: [https://www.freetoolwise.com/](https://www.freetoolwise.com/)**
 
-[![FreeToolWise](https://img.shields.io/badge/FreeToolWise-264%2B%20Tools-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.freetoolwise.com/)
+[![FreeToolWise](https://img.shields.io/badge/FreeToolWise-274%2B%20Tools-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.freetoolwise.com/)
 [![GitHub Stars](https://img.shields.io/github/stars/TanbirAhamed/awesome-free-web-tools?style=for-the-badge&logo=github&color=gold)](https://github.com/TanbirAhamed/awesome-free-web-tools/stargazers)
 [![100% Free to Use](https://img.shields.io/badge/Service-100%25%20Free%20to%20Use-success?style=for-the-badge)](https://www.freetoolwise.com/)
 [![Privacy First](https://img.shields.io/badge/Privacy-100%25%20Client--Side-emerald?style=for-the-badge)](https://www.freetoolwise.com/privacy-policy)
@@ -30,6 +30,7 @@ If you find this directory or any of these tools helpful, **please give this rep
 - [🧮 Financial, Math & Health Calculators](#-financial-math--health-calculators)
 - [🎨 Color Palette & CSS Generators](#-color-palette--css-generators)
 - [⏱️ Productivity, Timers & Clocks](#️-productivity-timers--clocks)
+- [🖱️ Hardware Diagnostics & Peripheral Testers](#️-hardware-diagnostics--peripheral-testers)
 - [🎮 Fun & Interactive Puzzle Games](#-fun--interactive-puzzle-games)
 - [📚 Technical Guides & Tutorials](#-technical-guides--tutorials)
 - [💡 Suggest a Tool or Request a Feature](#-suggest-a-tool-or-request-a-feature)
@@ -50,7 +51,7 @@ If you find this directory or any of these tools helpful, **please give this rep
 
 ## 🌐 Category Hubs (14 Core Categories)
 
-Explore all 264 tools neatly categorized into 14 dedicated hubs:
+Explore all 274+ tools neatly categorized into 14 dedicated hubs:
 
 | Hub Name | Description & Key Features | Explore Hub |
 | :--- | :--- | :--- |
@@ -109,6 +110,9 @@ Targeted collections that combine tools, converters, and guides for specific wor
 | **AI Essay Writer** | Generates outlines, structural arguments, and academic thesis drafts | [Use Essay Writer →](https://www.freetoolwise.com/tools/essay-writer) |
 | **AI Blog Post Writer** | Generates SEO-optimized blog posts with headings and structure | [Use Blog Post Writer →](https://www.freetoolwise.com/tools/ai-blog-post-writer) |
 | **AI Email Writer** | Composes professional emails for any context in seconds | [Use Email Writer →](https://www.freetoolwise.com/tools/ai-email-writer) |
+| **ChatGPT & AI Formatting Cleaner** | Strips raw Markdown syntax and detects hidden zero-width Unicode watermarks (`U+200B`, `U+202F`, `U+FEFF`) locally | [Use Formatting Cleaner →](https://www.freetoolwise.com/tools/chatgpt-formatting-cleaner) |
+| **Local LLM VRAM Calculator** | Estimates GPU VRAM, KV cache, GGUF quantization memory, and `llama.cpp` flags for local LLMs | [Use VRAM Calculator →](https://www.freetoolwise.com/tools/llm-vram-calculator) |
+| **AI API Cost Calculator** | Compares input/output token pricing across GPT, Claude, Gemini, and DeepSeek APIs | [Use API Cost Calc →](https://www.freetoolwise.com/tools/ai-api-cost-calculator) |
 
 ---
 
@@ -126,6 +130,8 @@ Targeted collections that combine tools, converters, and guides for specific wor
 | **UUID Generator** | Generate cryptographically secure RFC-compliant Version 4 UUIDs | [Use UUID Generator →](https://www.freetoolwise.com/tools/uuid-generator) |
 | **API Tester** | Test REST API endpoints with custom headers, body, and method | [Use API Tester →](https://www.freetoolwise.com/tools/api-tester) |
 | **cURL to Code** | Convert cURL commands to Python, JavaScript, Go, and other languages | [Use cURL to Code →](https://www.freetoolwise.com/tools/curl-to-code) |
+| **MCP Config Validator (`mcp.json`)** | Validates Claude Desktop, Cursor, and VS Code MCP JSON schemas locally, catches Windows `npx` & HTTP issues, and masks hardcoded keys in 1 click | [Use MCP Validator →](https://www.freetoolwise.com/tools/mcp-config-validator) |
+| **`.env` Secret Masker** | Generates safe `.env.example` templates and redacts API keys, tokens, and database URIs 100% locally in browser RAM | [Use .env Secret Masker →](https://www.freetoolwise.com/tools/env-secret-masker) |
 
 ---
 
@@ -142,6 +148,10 @@ Targeted collections that combine tools, converters, and guides for specific wor
 | **PDF Sign** | Draw or upload a signature and place it on any PDF page | [Use PDF Sign →](https://www.freetoolwise.com/tools/pdf-sign) |
 | **PDF to Word** | Converts PDF documents to editable DOCX files | [Use PDF to Word →](https://www.freetoolwise.com/tools/pdf-to-word) |
 | **PDF to JPG** | Exports each PDF page as a high-quality JPEG image | [Use PDF to JPG →](https://www.freetoolwise.com/tools/pdf-to-jpg) |
+| **PDF Redact (Permanent Raster)** | Permanently burns out sensitive text, SSNs, and credentials into rasterized pages in browser RAM (zero removable black overlays) | [Use PDF Redact →](https://www.freetoolwise.com/tools/pdf-redact) |
+| **PDF Protect** | Encrypts PDF files locally with password protection and permission controls without cloud uploads | [Use PDF Protect →](https://www.freetoolwise.com/tools/pdf-protect) |
+| **PDF to Grayscale** | Converts color PDFs to clean black-and-white / grayscale pages for printing directly in your browser | [Use PDF to Grayscale →](https://www.freetoolwise.com/tools/pdf-to-grayscale) |
+| **Transparent Signature Maker** | Draw or clean handwritten signatures into crisp transparent PNGs locally | [Use Signature Maker →](https://www.freetoolwise.com/tools/transparent-signature-maker) |
 
 ---
 
@@ -188,6 +198,12 @@ Targeted collections that combine tools, converters, and guides for specific wor
 | **TDEE & Calorie Calculator** | Computes Total Daily Energy Expenditure for weight maintenance and fat loss | [Use TDEE Calculator →](https://www.freetoolwise.com/tools/tdee-calculator) |
 | **Scientific Calculator** | Full-featured scientific calculator with trigonometry and logarithms | [Use Scientific Calc →](https://www.freetoolwise.com/tools/scientific-calculator) |
 | **Currency Converter** | Real-time exchange rates for 150+ currencies worldwide | [Use Currency Converter →](https://www.freetoolwise.com/tools/currency-converter) |
+| **Islamic Inheritance Calculator (Mirath)** | Deterministic Fara'id estate share calculator handling Awl, Radd, Hijab, and exact Quranic fractions | [Use Inheritance Calc →](https://www.freetoolwise.com/tools/islamic-inheritance-calculator) |
+| **Zakat Calculator** | Calculates annual 2.5% Zakat across cash, gold/silver Nisab, investments, and business assets | [Use Zakat Calculator →](https://www.freetoolwise.com/tools/zakat-calculator) |
+| **Electricity Cost Calculator (kWh)** | Estimates daily, monthly, and annual appliance power cost across regional kWh utility tariffs | [Use Electricity Calc →](https://www.freetoolwise.com/tools/electricity-cost-calculator) |
+| **Solar Panel & Battery Calculator** | Sizes off-grid/hybrid solar arrays (kW) and LiFePO4 battery backup capacity (Ah/kWh) | [Use Solar Calculator →](https://www.freetoolwise.com/tools/solar-panel-calculator) |
+| **Tile & Grout Calculator** | Computes floor/wall tile counts, waste allowance, boxes needed, and grout coverage | [Use Tile Calculator →](https://www.freetoolwise.com/tools/tile-calculator) |
+| **E-Commerce Profit & ROAS Calculator** | Calculates net profit margin, COGS, shipping/platform fees, and break-even ROAS | [Use E-Commerce Calc →](https://www.freetoolwise.com/tools/ecommerce-profit-calculator) |
 
 ---
 
@@ -215,6 +231,15 @@ Targeted collections that combine tools, converters, and guides for specific wor
 | **Habit Tracker** | Build daily habits with streak tracking and progress charts | [Use Habit Tracker →](https://www.freetoolwise.com/tools/habit-tracker) |
 | **To-Do List** | Manage tasks with priorities, categories, and completion tracking | [Use To-Do List →](https://www.freetoolwise.com/tools/to-do-list) |
 | **Typing Speed Test** | Measure words per minute (WPM) and accuracy with real-time feedback | [Use Typing Test →](https://www.freetoolwise.com/tools/typing-speed-test) |
+
+---
+
+## 🖱️ Hardware Diagnostics & Peripheral Testers
+
+| Tool | Capability & Output | Direct Access |
+| :--- | :--- | :--- |
+| **Mouse Double-Click & Polling Rate (Hz) Test** | Detects faulty micro-switch chatter with sub-millisecond `performance.now()` intervals and measures live coalesced mouse polling rate (Hz) | [Use Mouse Test →](https://www.freetoolwise.com/tools/mouse-double-click-test) |
+| **Keyboard Ghosting & NKRO Test (77-Key)** | Interactive 77-key ANSI visual matrix testing simultaneous keypress rollover (NKRO), ghosting, and physical `KeyboardEvent.code` switches | [Use Keyboard Test →](https://www.freetoolwise.com/tools/keyboard-ghosting-test) |
 
 ---
 
@@ -252,7 +277,12 @@ Read our expert-reviewed editorial tutorials for best practices on web developme
 - 📖 **[Understanding Compound Interest](https://www.freetoolwise.com/guides/understanding-compound-interest)** — How compound interest works and why it matters for your savings.
 - 📖 **[10 Free Tools Every Developer Needs](https://www.freetoolwise.com/guides/10-free-tools-every-developer-needs)** — Essential free developer tools for formatting, testing, and debugging.
 
-👉 **Browse All 25 Tutorials & Guides: [https://www.freetoolwise.com/guides](https://www.freetoolwise.com/guides)**
+👉 **Browse All Tutorials & Guides: [https://www.freetoolwise.com/guides](https://www.freetoolwise.com/guides)**
+
+### 🔬 Discover Research & Engineering Blog
+- 🌐 **[FreeToolWise Discover Hub](https://www.freetoolwise.com/discover)** — Technical explainers on [Browser-Based PDF Processing](https://www.freetoolwise.com/discover/how-browser-based-pdf-processing-works), [Zero-Upload Client-Side File Security](https://www.freetoolwise.com/discover/client-side-file-security-zero-upload-tools), [Local LLM VRAM Sizing](https://www.freetoolwise.com/discover/local-llm-vram-calculator-guide-2026), and [AI API Cost Benchmarks](https://www.freetoolwise.com/discover/ai-api-cost-calculator-guide-2026).
+- ✍️ **[FreeToolWise Engineering Blog (Hashnode)](https://freetoolwise.hashnode.dev/)** — Deep dives on MCP/env security, true raster PDF redaction, and browser Web APIs.
+- 📰 **[FreeToolWise on Medium](https://medium.com/@freetoolwise.help)** · 🐦 **[X / Twitter (@ToolWise86)](https://x.com/ToolWise86)**
 
 ---
 
@@ -305,24 +335,30 @@ FreeToolWise Architecture
 │   ├── /collections/browser-games
 │   └── /collections/lifestyle-habits
 │
-└── 📚 Knowledge Base (/guides) — 25 articles
-    ├── /guides/json-formatter-guide
-    ├── /guides/word-counter-guide
-    ├── /guides/base64-encoding-explained
-    ├── /guides/complete-guide-seo-meta-tags
-    ├── /guides/importance-image-compression
-    ├── /guides/how-to-generate-secure-passwords
-    ├── /guides/how-ai-summarizers-change-reading
-    ├── /guides/10-free-tools-every-developer-needs
-    ├── /guides/top-5-free-pdf-tools
-    └── ... and 16 more
+├── 📚 Knowledge Base (/guides) — Expert Technical Guides
+│   ├── /guides/json-formatter-guide
+│   ├── /guides/word-counter-guide
+│   ├── /guides/base64-encoding-explained
+│   ├── /guides/complete-guide-seo-meta-tags
+│   ├── /guides/importance-image-compression
+│   ├── /guides/how-to-generate-secure-passwords
+│   ├── /guides/how-ai-summarizers-change-reading
+│   ├── /guides/10-free-tools-every-developer-needs
+│   ├── /guides/top-5-free-pdf-tools
+│   └── ... and more
+│
+└── 🔬 Discover Research (/discover)
+    ├── /discover/how-browser-based-pdf-processing-works
+    ├── /discover/client-side-file-security-zero-upload-tools
+    ├── /discover/local-llm-vram-calculator-guide-2026
+    └── /discover/ai-api-cost-calculator-guide-2026
 ```
 
 ---
 
 ## 🏷️ SEO Keywords & Discoverability Tags
 
-`free-online-tools` `freetoolwise` `web-utilities` `developer-tools` `json-formatter` `image-compressor` `pdf-merger` `pdf-compressor` `word-counter` `grammar-checker` `ai-summarizer` `base64-converter` `youtube-thumbnail-downloader` `loan-emi-calculator` `compound-interest-calculator` `water-sort-puzzle` `infinite-emoji-fusion` `screen-time-calculator` `chatgpt-overused-words` `ai-cliche-detector` `pii-redactor` `deepseek-think-tag-remover` `privacy-focused-tools` `no-signup-tools` `background-remover-hd` `free-pdf-tools` `ai-writing-tools` `free-image-tools` `online-calculators` `css-generators` `qr-code-generator` `password-generator` `remove-background-free` `hd-bg-remover` `awesome-list` `awesome-web-tools`
+`free-online-tools` `freetoolwise` `web-utilities` `developer-tools` `json-formatter` `image-compressor` `pdf-merger` `pdf-compressor` `pdf-redact` `word-counter` `grammar-checker` `ai-summarizer` `base64-converter` `youtube-thumbnail-downloader` `loan-emi-calculator` `compound-interest-calculator` `islamic-inheritance-calculator` `solar-panel-calculator` `electricity-cost-calculator` `tile-calculator` `ecommerce-profit-calculator` `mcp-config-validator` `env-secret-masker` `chatgpt-formatting-cleaner` `mouse-double-click-test` `keyboard-ghosting-test` `llm-vram-calculator` `ai-api-cost-calculator` `water-sort-puzzle` `infinite-emoji-fusion` `screen-time-calculator` `chatgpt-overused-words` `ai-cliche-detector` `pii-redactor` `deepseek-think-tag-remover` `privacy-focused-tools` `no-signup-tools` `background-remover-hd` `free-pdf-tools` `ai-writing-tools` `free-image-tools` `online-calculators` `css-generators` `qr-code-generator` `password-generator` `remove-background-free` `hd-bg-remover` `awesome-list` `awesome-web-tools`
 
 ---
 
@@ -341,8 +377,9 @@ Reproduction or redistribution of the underlying source code or site infrastruct
 
 <p align="center">
   <a href="https://www.freetoolwise.com/">🌐 Homepage</a> •
-  <a href="https://www.freetoolwise.com/tools">🛠️ All 264+ Tools</a> •
+  <a href="https://www.freetoolwise.com/tools">🛠️ All 274+ Tools</a> •
   <a href="https://www.freetoolwise.com/collections">🎯 Topic Collections</a> •
   <a href="https://www.freetoolwise.com/guides">📚 Technical Guides</a> •
+  <a href="https://www.freetoolwise.com/discover">🔬 Discover</a> •
   <a href="https://www.freetoolwise.com/about">ℹ️ About FreeToolWise</a>
 </p>
