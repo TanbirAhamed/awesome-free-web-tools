@@ -132,6 +132,8 @@ Targeted collections that combine tools, converters, and guides for specific wor
 | **cURL to Code** | Convert cURL commands to Python, JavaScript, Go, and other languages | [Use cURL to Code →](https://www.freetoolwise.com/tools/curl-to-code) |
 | **MCP Config Validator (`mcp.json`)** | Validates Claude Desktop, Cursor, and VS Code MCP JSON schemas locally, catches Windows `npx` & HTTP issues, and masks hardcoded keys in 1 click | [Use MCP Validator →](https://www.freetoolwise.com/tools/mcp-config-validator) |
 | **`.env` Secret Masker** | Generates safe `.env.example` templates and redacts API keys, tokens, and database URIs 100% locally in browser RAM | [Use .env Secret Masker →](https://www.freetoolwise.com/tools/env-secret-masker) |
+| **SKILL.md Validator** | Validate AI agent `SKILL.md` frontmatter and instructions locally | [Use SKILL.md Validator →](https://www.freetoolwise.com/tools/skill-md-validator) |
+| **HAR File Sanitizer** | Scrub cookies, Bearer tokens, and API keys from `.har` captures client-side | [Use HAR File Sanitizer →](https://www.freetoolwise.com/tools/har-file-sanitizer) |
 
 ---
 
@@ -152,6 +154,8 @@ Targeted collections that combine tools, converters, and guides for specific wor
 | **PDF Protect** | Encrypts PDF files locally with password protection and permission controls without cloud uploads | [Use PDF Protect →](https://www.freetoolwise.com/tools/pdf-protect) |
 | **PDF to Grayscale** | Converts color PDFs to clean black-and-white / grayscale pages for printing directly in your browser | [Use PDF to Grayscale →](https://www.freetoolwise.com/tools/pdf-to-grayscale) |
 | **Transparent Signature Maker** | Draw or clean handwritten signatures into crisp transparent PNGs locally | [Use Signature Maker →](https://www.freetoolwise.com/tools/transparent-signature-maker) |
+| **PDF Redaction Checker** | Audit redacted PDFs locally for hidden text under black boxes | [Use PDF Redaction Checker →](https://www.freetoolwise.com/tools/pdf-redaction-checker) |
+| **PDF Link Remover** | Strip clickable hyperlinks and tracking URLs from PDFs locally | [Use PDF Link Remover →](https://www.freetoolwise.com/tools/pdf-link-remover) |
 
 ---
 
